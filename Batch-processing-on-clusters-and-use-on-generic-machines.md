@@ -36,7 +36,7 @@ For RockFish, you must ```ssh [user]@login.rockfish.jhu.edu``` and then once log
 
 The RockFish cluster does not yet have CMSSW available, but ... [More to come]
 
-# Setting up a compatible environment on a generic system
+# Loading a compatible environment on generic systems
 
 ## Cluster
 

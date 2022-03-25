@@ -44,17 +44,17 @@ p_Gen_JJEW_BSI_ghv1_1_MCFM = p_Gen_JJEW_SIG_ghv1_1_MCFM + (p_Gen_JJEW_BSI_ghv1_1
 
 ## Theory-level
 
-xsec, lumi, k-factors, etc
+xsec (including appropriate BR), lumi, k-factors (NNLO/LO or NNLO/NLO, set by flag in .csv), p_Gen_CPStoBWPropRewgt (for POWHEG-generated events)
 
 KFactor_QCD_ggZZ_Nominal
 
-KFactor_EW_qqZZ, KFactor_QCD_qqZZ_M(?)
+KFactor_EW_qqZZ, KFactor_QCD_qqZZ_M
 
 LepSF(?)
 
 ## Reconstruction
 
-overallEventWeight, L1prefiringWeight, Bin40, etc
+overallEventWeight*L1prefiringWeight/Bin40
 
 overallEventWeight (which is normalized by gen_sumWeights) = PUWeight * genHEPMCweight * dataMCWeight * trigEffWeight
 

@@ -1,5 +1,14 @@
 # Steps to Complete Analysis 
 
+## Add Probabilities to Trees for Reweighting 
+
+`python3 AddOnShellMelaToTree.py <outputdir> <Input_Trees> <MELA_Probabilities>`
+
+Input_Trees is a txt file with the path to the tree you want to calculate probabilities for and the native probability for that tree written on the same line separated by a white-space character.
+
+Example:
+
+<Path to tree> <p_Gen_GG_ghg2_1_ghz1_1_JHUgen>
 
 # Misc Utilities 
 ## Plotting Discriminants from Trees

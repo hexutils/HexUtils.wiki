@@ -3,7 +3,7 @@
 
 # Misc Utilities 
 ## Plotting Discriminants from Trees
-Use the script Called Plot_Discriminants.py in the OnShell_Scripts/Misc_Scripts Directory  
+Use the script Called Plot_Discriminants.py in the **OnShell_Scripts/Misc_Scripts** Directory. It should be called from the top directory so you will have to move it from the **Misc_Scripts** folder.  
 
 `python3 Plot_Discriminants.py <Input Tree> <Output_Directory> <List of Probabilities>`
 

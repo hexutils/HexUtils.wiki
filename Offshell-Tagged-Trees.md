@@ -47,10 +47,10 @@ Samples processed with Dbkg fixed:
 
 # Onshell-crossfeed: 
 ## ZH125ZZ 
-*  /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/2017/ZH125/
+*  /eos/user/s/skyriaco/Offshell/Crossfeed/ZH125ZZ/200205_CutBased/
 
 ## VH125WW
-*  
+*  /eos/user/s/skyriaco/Offshell/Crossfeed/ZHWW17/
 
 ## ttH125
 * /eos/user/s/skyriaco/Offshell/Crossfeed/200205_CutBased/MC_201*/ttH125/

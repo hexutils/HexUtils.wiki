@@ -10,11 +10,9 @@ Samples processed with Dbkg fixed:
 /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/gg/
 
 ## Jet Systematics : 
-/eos/user/s/skyriaco/Offshell/newSyst/jer/
-
-/eos/user/s/skyriaco/Offshell/newSyst/jes/
-
-/eos/user/s/skyriaco/Offshell/newSyst/btag/
+/eos/user/s/skyriaco/Offshell/newSyst/jer/../gg/
+/eos/user/s/skyriaco/Offshell/newSyst/jes/../gg/
+/eos/user/s/skyriaco/Offshell/newSyst/btag/../gg/
 
 
 # EW offshell : 
@@ -22,7 +20,9 @@ Samples processed with Dbkg fixed:
 /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/VBF/
 
 ## Jet Systematics: 
-
+/eos/user/s/skyriaco/Offshell/newSyst/jer/../VBF/
+/eos/user/s/skyriaco/Offshell/newSyst/jes/../VBF/
+/eos/user/s/skyriaco/Offshell/newSyst/btag/../VBF/
 
 # background : 
 ## Nominal : 

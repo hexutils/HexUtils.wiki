@@ -6,13 +6,13 @@ Samples processed with Dbkg fixed:
 # gluon fusion High mass : 
 
 # gluon fusion Offshell : 
-> ## Nominal : 
-> /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/gg/
+## Nominal : 
+* /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/gg/
 
-> ## Jet Systematics : 
-> > /eos/user/s/skyriaco/Offshell/newSyst/jer/../gg/
-> > /eos/user/s/skyriaco/Offshell/newSyst/jes/../gg/
-> > /eos/user/s/skyriaco/Offshell/newSyst/btag/../gg/
+## Jet Systematics : 
+* /eos/user/s/skyriaco/Offshell/newSyst/jer/../gg/
+* /eos/user/s/skyriaco/Offshell/newSyst/jes/../gg/
+* /eos/user/s/skyriaco/Offshell/newSyst/btag/../gg/
 
 
 # EW offshell : 

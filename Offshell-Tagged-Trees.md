@@ -16,20 +16,24 @@ Samples processed with Dbkg fixed:
 
 
 # EW offshell : 
-> ## Nominal : 
-> /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/VBF/
+ ## Nominal : 
+* /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/VBF/
 
-> ## Jet Systematics: 
-> > /eos/user/s/skyriaco/Offshell/newSyst/jer/../VBF/
-> > /eos/user/s/skyriaco/Offshell/newSyst/jes/../VBF/
-> > /eos/user/s/skyriaco/Offshell/newSyst/btag/../VBF/
+ ## Jet Systematics: 
+* /eos/user/s/skyriaco/Offshell/newSyst/jer/../VBF/
+* /eos/user/s/skyriaco/Offshell/newSyst/jes/../VBF/
+* /eos/user/s/skyriaco/Offshell/newSyst/btag/../VBF/
 
 # background : 
 ## Nominal : 
-/eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2016_CorrectBTag/ZZTo4l*
-/eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2017/ZZTo4l*
-/eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2018/ZZTo4lext*
+* /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2016_CorrectBTag/ZZTo4l*
+* /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2017/ZZTo4l*
+* /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2018/ZZTo4lext*
 
 ## Jet Systematics: 
+*  /eos/user/s/skyriaco/Offshell/newSyst/jer/jerD/200205_CutBased/MC_2016_CorrectBTag/ZZTo4l*/ZZ4lAnalysis.root
+*  /eos/user/s/skyriaco/Offshell/newSyst/jer/jerD/200205_CutBased/MC_2017/ZZTo4l*/ZZ4lAnalysis.root
+*  /eos/user/s/skyriaco/Offshell/newSyst/jer/jerD/200205_CutBased/MC_2018/ZZTo4lext*/ZZ4lAnalysis.root
+
 
 # Onshell-crossfeed: 

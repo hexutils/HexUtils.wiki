@@ -24,7 +24,7 @@ Samples processed with Dbkg fixed:
 * /eos/user/s/skyriaco/Offshell/newSyst/jes/../VBF/
 * /eos/user/s/skyriaco/Offshell/newSyst/btag/../VBF/
 
-# background : 
+# QQZZ background : 
 ## Nominal : 
 * /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2016_CorrectBTag/ZZTo4l*
 * /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_2017/ZZTo4l*

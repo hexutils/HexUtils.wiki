@@ -10,6 +10,9 @@ Samples processed with Dbkg fixed:
 /eos/user/g/gritsan/Write/TaggedTrees/OffshellTemplateTrees20220923/nominal/cjlst/RunIILegacy/200205_CutBased/MC_201*/OffshellAC/gg/
 
 ## Jet Systematics : 
+/eos/user/s/skyriaco/Offshell/newSyst/jer/
+/eos/user/s/skyriaco/Offshell/newSyst/jes/
+/eos/user/s/skyriaco/Offshell/newSyst/btag/
 
 
 # EW offshell : 

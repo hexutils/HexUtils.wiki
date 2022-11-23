@@ -54,7 +54,7 @@ Samples processed with Dbkg fixed:
 *  /eos/user/s/skyriaco/Offshell/Crossfeed/ZHWW17/
 
 ## ttH125
-* /eos/user/s/skyriaco/Offshell/Crossfeed/200205_CutBased/MC_201*/ttH125/
+* /eos/user/s/skyriaco/Offshell/Crossfeed/ttH125ZZ/
 
 
 ## VHmumu

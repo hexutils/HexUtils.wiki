@@ -5,13 +5,13 @@ Samples processed with Dbkg fixed:
 
 # gluon fusion High mass : 
 ## Nominal : 
+* /eos/user/g/gritsan/Write/Reweighting/new_POWHEG_to_offshell/nominal
 
 
 ## Jet syst : 
 * /eos/user/g/gritsan/Write/Reweighting/new_POWHEG_to_offshell/jes
 * /eos/user/g/gritsan/Write/Reweighting/new_POWHEG_to_offshell/jer
 * /eos/user/g/gritsan/Write/Reweighting/new_POWHEG_to_offshell/btag
-* /eos/user/g/gritsan/Write/Reweighting/new_POWHEG_to_offshell/nominal
 
 
 

@@ -2,7 +2,10 @@ Samples processed with Dbkg fixed:
 
 
 # Data : 
+## 4L DATA : 
 
+## ZX : 
+* /eos/user/s/skyriaco/Offshell/DATA/ZX/200430_LegacyRun2
 # gluon fusion High mass : 
 ## Nominal : 
 * /eos/user/g/gritsan/Write/Reweighting/new_POWHEG_to_offshell/nominal
